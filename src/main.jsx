@@ -7,7 +7,7 @@ import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter basename="/automatizacion-it">
+    <BrowserRouter basename="/ordenes-de-pedido">
       <AuthProvider>
         <App />
       </AuthProvider>
