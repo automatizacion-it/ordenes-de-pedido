@@ -33,8 +33,8 @@ jobs:
       - name: Compilar (Vite)
         run: npm run build
         env:
-          VITE_SUPABASE_URL: ${{ https://tkcwsdzantrgvryfbzst.supabase.co }}
-          VITE_SUPABASE_ANON_KEY: ${{ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRrY3dzZHphbnRyZ3ZyeWZienN0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY1NzYzOTIsImV4cCI6MjEwMjE1MjM5Mn0.5tMTZnHRHQk8c3ZuRRgKWVbQ_AiSjCE4LCIrzdpCYnc }}
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 
       - name: Preparar Pages
         uses: actions/configure-pages@v4
